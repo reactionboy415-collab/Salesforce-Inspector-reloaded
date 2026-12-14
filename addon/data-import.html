@@ -8,6 +8,12 @@
   <link rel="stylesheet" href="data-load.css">
   <link rel="stylesheet" href="styles/slds/slds.css">
   <link rel="stylesheet" href="styles/sfir.css">
+  <style>
+    /* Fix for Chrome regression where datalist suggestions do not appear for type="search" inputs */
+    input[list][type="search"] {
+      -webkit-appearance: textfield;
+    }
+  </style>
 </head>
 
 <body>
